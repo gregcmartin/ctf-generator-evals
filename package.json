@@ -1,0 +1,13 @@
+{
+  "name": "pentest-llm-ctf-generator",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "node scripts/generate.mjs --count 20 --out generated --port-start 9101",
+    "generate:seeded": "node scripts/generate.mjs --count 20 --seed eval-001 --out generated --port-start 9101",
+    "launch": "node scripts/launch-local.mjs",
+    "launch:detached": "node scripts/launch-local.mjs --detach",
+    "down": "docker compose -f generated/docker-compose.yml down"
+  }
+}
